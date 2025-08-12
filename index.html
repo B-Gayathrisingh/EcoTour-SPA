@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>EcoTour – Explore Nature</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- Header with logo and title -->
+  <header>
+    <div class="branding">
+      <h1>EcoTour – Explore Nature</h1>
+    </div>
+    <nav class="sticky-nav">
+      <a href="#about">About</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-text">
+      <h2>Discover the beauty of the natural world</h2>
+      <p>Join us on a journey to explore and protect nature's wonders.</p>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section about">
+    <h2>About EcoTour</h2>
+    <p>EcoTour is dedicated to providing eco-friendly travel experiences that allow you to explore the beauty of nature responsibly. Our tours are designed to minimize environmental impact while maximizing your connection to the great outdoors.</p>
+  </section>
+
+  <!-- Gallery Section -->
+  <section id="gallery" class="section gallery">
+    <h2>Image Gallery</h2>
+    <div class="gallery-grid">
+      <img src="nature1.jpg" alt="Mountain View" />
+      <img src="nature2.jpg" alt="Forest Trail" />
+      <img src="nature3.jpg" alt="Lake Reflection" />
+      <img src="nature4.jpg" alt="Sunset Over Hills" />
+      
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section contact">
+    <h2>Contact Us</h2>
+    <form id="contactForm" novalidate>
+      <label for="name">Name *</label>
+      <input type="text" id="name" name="name" required placeholder="Your full name" />
+
+      <label for="email">Email *</label>
+      <input type="email" id="email" name="email" required placeholder="you@example.com" />
+
+      <label>Preferred Contact Method *</label>
+      <div class="radio-group">
+        <label><input type="radio" name="contactMethod" value="email" required /> Email</label>
+        <label><input type="radio" name="contactMethod" value="phone" /> Phone</label>
+      </div>
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="4" placeholder="Write your message here..."></textarea>
+
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Footer with social media links -->
+  <footer>
+    <div class="social-links">
+      <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+      <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+      <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+    </div>
+    <p>&copy; 2025 EcoTour. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
